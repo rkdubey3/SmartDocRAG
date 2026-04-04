@@ -1,0 +1,7 @@
+Answer based only on the context below.
+
+Context:
+{{$context}}
+
+Question:
+{{$question}}

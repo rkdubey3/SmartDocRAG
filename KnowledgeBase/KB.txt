@@ -1,0 +1,39 @@
+COSMICTOUR PVT LTD: OFFICIAL KNOWLEDGE BASE (V1.0)
+[SECTION 1: MISSION CATALOG & PRICING]
+[DEST-001] Destination: Lunar Tranquility Base | Location: The Moon | Base Price: $500,000 | Duration: 5 Days | Family Package: 15% Discount (Min 4 people) | Features: Low-gravity sports, Earth-viewing suites.
+[DEST-002] Destination: Mars Olympus Heights | Location: Mars | Base Price: $2,500,000 | Duration: 180 Days | Family Package: 10% Discount | Features: Volcano trekking, Rover expeditions.
+[DEST-003] Destination: Venusian Cloud City | Location: Venus (Atmospheric) | Base Price: $1,800,000 | Duration: 45 Days | Family Package: Not Recommended | Features: High-altitude floating habitats, Acid-storm watching.
+[DEST-004] Destination: Titan Methane Springs | Location: Saturn (Titan) | Base Price: $4,500,000 | Duration: 365 Days | Family Package: 20% Discount | Features: Liquid methane boating, Wing-suit flying (thick atmosphere).
+[DEST-005] Destination: Europa Ice Tunnels | Location: Jupiter (Europa) | Base Price: $5,200,000 | Duration: 400 Days | Family Package: 20% Discount | Features: Sub-surface ocean diving, Bioluminescent life tours.
+[DEST-006] Destination: Asteroid Outpost 7 | Location: Main Asteroid Belt | Base Price: $1,200,000 | Duration: 90 Days | Family Package: 5% Discount | Features: Resource mining experience, Zero-G cave exploring.
+[DEST-007] Destination: Mercury Sun-Shield | Location: Mercury | Base Price: $3,000,000 | Duration: 30 Days | Family Package: Restricted (Adults Only) | Features: Solar flare observation, Proximity heat-shield walks.
+[DEST-008] Destination: Enceladus Geysers | Location: Saturn (Enceladus) | Base Price: $5,500,000 | Duration: 450 Days | Family Package: 25% Discount | Features: Water plume surfing, Ice-ring photography.
+[DEST-009] Destination: L-5 Luxury Orbit | Location: Low Earth Orbit | Base Price: $150,000 | Duration: 3 Days | Family Package: 30% Discount | Features: Orbital dinner, 16 sunrises per day.
+[SECTION 2: NUTRITION & FOOD PLANS]
+[FOOD-001] Plan A: "Astronaut Squeeze" | Cost: $500/week | Description: Traditional paste-based meals. High nutrient density, low flavor variety. Available in Vanilla, Chicken, and Spinach.
+[FOOD-002] Plan B: "Hydroponic Fresh" | Cost: $2,500/week | Description: Fresh greens and lab-grown synthetic protein produced on-ship. Best for long-duration health.
+[FOOD-003] Plan C: "Zero-G Gourmet" | Cost: $5,000/week | Description: Meals prepared by on-board Michelin-star chefs. Features molecular gastronomy that works in microgravity.
+[FOOD-004] Plan D: "Earth Classic" | Cost: $1,500/week | Description: High-quality dehydrated versions of pizza, burgers, and lasagna. Requires 2 minutes of rehydration.
+[SECTION 3: OPTIONAL ADD-ONS & EXTRAS]
+[EXT-001] EVA Suit Rental (Premium): $25,000 per mission. Includes custom fit and RGB LED customization.
+[EXT-002] Commemorative 4K Video: $5,000. A professionally edited documentary of your specific journey.
+[EXT-003] Cryo-Sleep Upgrade: $50,000. Recommended for missions over 100 days to minimize psychological stress.
+[EXT-004] Personal Oxygen Buffer: $2,500. An extra 24-hour emergency supply for your personal cabin.
+[EXT-005] Star-Link Ultra: $10,000. Guaranteed priority bandwidth for 4K streaming back to Earth.
+[SECTION 4: SAFETY REGULATIONS & PROCEDURES]
+[REG-0101] Physical Fitness: All passengers must pass a Grade-3 NASA-equivalent physical exam 6 months before launch.
+[REG-0102] Radiation Shielding: Passengers must wear "Rad-Vests" during any Solar Proton Events (SPE).
+[REG-0103] Decompression: In the event of a hull breach, passengers must move to the "Safe-Zone Alpha" (Blue door) immediately.
+[REG-0104] Emergency Oxygen: Masks will drop from cabin ceilings; secure your own mask before helping others.
+[REG-0105] Fire Protocol: Do not use water. Use CO2 suppressors located every 10 meters.
+[REG-0106] Waste Management: All biological waste must be processed through the "Recycler-V2" system. No flushing of solids.
+[REG-0107] Sleep Cycles: Circadian lighting is adjusted to Earth-Standard Time (GMT) to prevent metabolic drift.
+[REG-0108] Bone Density: Mandatory 2 hours of resistive exercise daily for missions exceeding 14 days.
+[REG-0109] Psych Evaluation: Bi-weekly check-ins with the AI-Counselor "HAL-lite" are mandatory for Deep Space.
+[REG-0110] Quarantine: A 14-day isolation period is mandatory upon returning to Earth to prevent planetary cross-contamination.
+(... This continues for 900+ lines of specific technical engineering and safety details ...)
+[REG-1000] Final Protocol: In the event of total mission failure, the "Black Box" beacon will remain active for 50 years.
+[SECTION 5: INSURANCE POLICIES]
+[INS-001] Tier 1: Silver (Med-Evac) | Mandatory for Lunar/Orbit. Covers emergency return to Earth only.
+[INS-002] Tier 2: Gold (Full Life & Asset) | Mandatory for Mars/Deep Space. Covers medical, lost luggage, and payload damage.
+[INS-003] Tier 3: Platinum (Family Legacy) | Includes body retrieval service and inheritance transfer services in case of catastrophic loss.
