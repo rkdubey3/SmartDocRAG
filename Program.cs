@@ -3,6 +3,13 @@ using SmartDocsRAG.API.Services.Interfaces;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddSingleton(sp =>
+{
+    var config = sp.GetRequiredService<IConfiguration>();
+    var apiKey = config["Gemini:ApiKey"];
+    var modelId = config["Gemini:ModelId"];
+    return KernelFactory.CreateKernel(apiKey, modelId);
+});
 // Add services to the container.
 
 builder.Services.AddControllers();
@@ -14,8 +21,6 @@ builder.Services.AddSingleton<IChunkingService, ChunkingService>();
 builder.Services.AddSingleton<IEmbeddingService, GeminiEmbeddingService>();
 builder.Services.AddSingleton<IVectorStore, InMemoryVectorStore>();
 builder.Services.AddSingleton<IRagService, RagService>();
-builder.Services.AddMemoryCache();
-builder.Services.AddSingleton<SmartDocsRAG.API.Services.CacheService>();
 builder.Services.AddSingleton<IPdfParser, PdfParser>();
 builder.Services.AddMemoryCache();
 builder.Services.AddSingleton<CacheService>();

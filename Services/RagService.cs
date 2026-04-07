@@ -1,4 +1,6 @@
-﻿using SmartDocsRAG.API.Helpers;
+﻿using Microsoft.SemanticKernel;
+using Microsoft.SemanticKernel.ChatCompletion;
+using SmartDocsRAG.API.Helpers;
 using SmartDocsRAG.API.Services.Interfaces;
 using System.Text;
 using System.Text.Json;
@@ -13,8 +15,9 @@ namespace SmartDocsRAG.API.Services
         private readonly string _apiKey;
         private readonly CacheService _cacheService;
         private readonly ILlmService _llmService;
+        private readonly Kernel _kernel;
 
-        public RagService(IEmbeddingService embeddingService, IVectorStore vectorStore, IConfiguration config, CacheService cacheService, ILlmService llmService)
+        public RagService(IEmbeddingService embeddingService, IVectorStore vectorStore, IConfiguration config, CacheService cacheService, ILlmService llmService, Kernel kernel)
         {
             _embeddingService = embeddingService;
             _vectorStore = vectorStore;
@@ -22,14 +25,15 @@ namespace SmartDocsRAG.API.Services
             _apiKey = config["Gemini:ApiKey"];
             _cacheService = cacheService;
             _llmService = llmService;
+            _kernel = kernel;
         }
 
         public async Task<string> AskAsync(string query)
         {
             var queryEmbedding = _cacheService.GetOrCreate(
-                             $"embed_{query}",
-                             () => _embeddingService.GenerateEmbedding(query).Result
-                         );
+                $"embed_{query}",
+                () => _embeddingService.GenerateEmbedding(query).Result
+            );
 
             var topChunks = _vectorStore.GetAll()
                 .Select(x => new
@@ -42,25 +46,26 @@ namespace SmartDocsRAG.API.Services
                 .Select(x => x.Text);
 
             var context = string.Join("\n", topChunks);
-
             var promptTemplate = await File.ReadAllTextAsync("Prompts/rag-prompt.txt");
-
             var prompt = promptTemplate
                 .Replace("{{$context}}", context)
                 .Replace("{{$question}}", query);
 
-            var body = new
+            // Use Semantic Kernel for LLM call
+            try
             {
-                contents = new[]
-                {
-                new {
-                    parts = new[] { new { text = prompt } }
-                }
+                var chat = _kernel.GetRequiredService<IChatCompletionService>();
+                var history = new ChatHistory();
+                history.AddUserMessage(prompt);
+                var result = await chat.GetChatMessageContentAsync(history);
+                return result?.Content ?? string.Empty;
             }
-            };
-
-            var answer = await _llmService.GenerateAsync(prompt);
-            return answer;
+            catch
+            {
+                // fallback to existing LLM service if kernel fails
+                var answer = await _llmService.GenerateAsync(prompt);
+                return answer;
+            }
         }
     }
 }
